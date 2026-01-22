@@ -1,0 +1,31 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="body" x1="64" y1="44" x2="196" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F7FB"/>
+      <stop offset="1" stop-color="#C9CEDA"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="84" y1="66" x2="172" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="94" y1="86" x2="162" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35E2F2"/>
+      <stop offset="1" stop-color="#7AE7F7"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="256" height="256" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#64748B" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M64 96C64 70.4 84.4 50 110 50H146C171.6 50 192 70.4 192 96V128C192 153.6 171.6 174 146 174H110C84.4 174 64 153.6 64 128V96Z" fill="url(#screen)" stroke="#D1D5DB" stroke-width="6"/>
+    <path d="M52 92C40.954 92 32 100.954 32 112V134C32 145.046 40.954 154 52 154H60V92H52Z" fill="url(#body)"/>
+    <path d="M204 92C215.046 92 224 100.954 224 112V134C224 145.046 215.046 154 204 154H196V92H204Z" fill="url(#body)"/>
+    <path d="M70 156C70 118 97.98 88 136 88H152C190.02 88 218 118 218 156V178C218 210.4 191.4 237 159 237H97C64.6 237 38 210.4 38 178V176C38 162.7 48.7 152 62 152H70Z" fill="url(#body)" stroke="#BFC5D2" stroke-width="4"/>
+    <path d="M96 204H160" stroke="#A0A7B5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M98 100C98 91.163 105.163 84 114 84H142C150.837 84 158 91.163 158 100V118C158 126.837 150.837 134 142 134H114C105.163 134 98 126.837 98 118V100Z" fill="url(#screen)"/>
+    <path d="M113 109C113 103.477 117.477 99 123 99C128.523 99 133 103.477 133 109V112C133 117.523 128.523 122 123 122C117.477 122 113 117.523 113 112V109Z" fill="url(#glow)"/>
+    <path d="M135 109C135 103.477 139.477 99 145 99C150.523 99 155 103.477 155 109V112C155 117.523 150.523 122 145 122C139.477 122 135 117.523 135 112V109Z" fill="url(#glow)"/>
+    <path d="M117 150C117 144.477 121.477 140 127 140H129C134.523 140 139 144.477 139 150V150C139 155.523 134.523 160 129 160H127C121.477 160 117 155.523 117 150V150Z" fill="#94A3B8"/>
+    <text x="86" y="196" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600" fill="#4B5563">Reddi</text>
+  </g>
+</svg>
